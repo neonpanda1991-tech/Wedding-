@@ -138,5 +138,9 @@ var ov=document.getElementById('ov'),ok=0;
 for(var i=0;i<22;i++){var p=document.createElement('div');p.className='dot';var z=(Math.random()*5+3)+'px';p.style.width=z;p.style.height=z;p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(Math.random()*6+6)+'s';p.style.animationDelay=(Math.random()*4)+'s';document.getElementById('pts').appendChild(p)}
 function openEnv(){if(ok)return;ok=1;ov.classList.add('open');setTimeout(function(){ov.classList.add('hide')},1700)}
 ov.addEventListener('click',openEnv);ov.addEventListener('touchstart',openEnv);
-var t=new Date(2027,4,31,11,0,0).getTime();
+var t=new Date(2027,4,31,11,0,0).getTime();setInterval(function(){var diff=t-new Date().getTime();if(diff<0)return;document.getElementById('d').innerText=String(Math.floor(diff/86400000)).padStart(2,'0');document.getElementById('h').innerText=String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');document.getElementById('m').innerText=String(Math.floor((diff%3600000)/60000)).padStart(2,'0');document.getElementById('s').innerText=String(Math.floor((diff%60000)/1000)).padStart(2,'0')},1000);
+</script>
+</body>
+</html>
+
 
