@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matrimonio P &amp; V</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root{--ivory:#f8f4ec;--gold:#c5a059;--dark:#8f6b29;--txt:#3b332b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#191612;font-family:'Montserrat',sans-serif;color:var(--txt);display:flex;justify-content:center;overflow-x:hidden}
+#ov{position:fixed;inset:0;background:radial-gradient(circle,#2d2720,#110e0b);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:1.2s;cursor:pointer}
+#ov.hide{opacity:0;visibility:hidden;pointer-events:none}
+.env{position:relative;width:305px;height:200px;background:#ece3d2;border:1px solid var(--gold);box-shadow:0 25px 60px rgba(0,0,0,.75);animation:fl 4s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.let{position:absolute;inset:10px 12px;background:#fffdf9;border:1px solid var(--gold);text-align:center;transition:1.3s;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.env.open .let{transform:translateY(-120px)}
+.pkt{position:absolute;inset:0;z-index:3;background:linear-gradient(135deg,#f7f1e5 50%,transparent 50%),linear-gradient(225deg,#f1e9d8 50%,transparent 50%)}
+.pkt::after{content:"";position:absolute;bottom:0;left:0;right:0;height:110px;background:#f8f2e6;clip-path:polygon(0 100%,50% 15%,100% 100%)}
+.flp{position:absolute;top:0;left:0;right:0;height:115px;background:#e5dac4;clip-path:polygon(0 0,50% 95%,100% 0);transform-origin:top;transition:.9s;z-index:4}
+.env.open .flp{transform:rotateX(180deg);z-index:1}
+.seal{position:absolute;top:82px;left:50%;transform:translateX(-50%);width:54px;height:54px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#f6e2b3,#9e762f);border:1.5px solid #fff8e6;box-shadow:0 0 22px rgba(235,211,152,.7);z-index:5;display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Great Vibes',cursive;font-size:22px;transition:.4s}
+.env.open .seal{opacity:0;transform:translateX(-50%) scale(1.3)}
+.hint{margin-top:32px;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#ebd398;animation:pu 2s infinite}
+@keyframes pu{0%,100%{opacity:.4}50%{opacity:1}}
+#pts{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
+.dot{position:absolute;background:radial-gradient(circle,#ebd398,transparent 70%);border-radius:50%;animation:fa linear infinite}
+@keyframes fa{0%{transform:translateY(-10vh);opacity:0}20%{opacity:.85}80%{opacity:.75}100%{transform:translateY(110vh);opacity:0}}
+.page{width:100%;max-width:460px;background:var(--ivory);background-image:radial-gradient(#dfd5c3 .7px,transparent .7px);background-size:20px 20px;padding:22px 16px 60px;min-height:100vh}
+.card{border:1.2px solid var(--gold);background:#fffefa;padding:38px 20px;margin-bottom:22px;text-align:center;position:relative;box-shadow:0 10px 28px rgba(60,50,35,.08)}
+.card::before{content:"";position:absolute;inset:6px;border:.6px solid rgba(197,160,89,.6);pointer-events:none}
+.c{position:absolute;width:22px;height:22px;border-color:var(--dark);border-style:solid}
+.tl{top:10px;left:10px;border-width:1.5px 0 0 1.5px}.tr{top:10px;right:10px;border-width:1.5px 1.5px 0 0}
+.bl{bottom:10px;left:10px;border-width:0 0 1.5px 1.5px}.br{bottom:10px;right:10px;border-width:0 1.5px 1.5px 0}
+.scr{font-family:'Great Vibes',cursive;font-size:42px;color:var(--dark);font-weight:400;margin-bottom:6px}
+.ser{font-family:'Cormorant Garamond',serif}
+.ini{font-size:60px;font-style:italic;letter-spacing:5px;color:var(--dark);margin:4px 0}
+.sub{font-size:10.5px;letter-spacing:3px;text-transform:uppercase;color:var(--dark)}
+.dt{font-size:23px;letter-spacing:2px;margin:8px 0 22px}
+.cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:310px;margin:0 auto}
+.cd div{border:1px solid rgba(197,160,89,.7);background:#fffdf9;padding:10px 4px}
+.cd span{display:block;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:var(--dark)}
+.cd small{font-size:8.5px;text-transform:uppercase;letter-spacing:1px;color:#786d60}
+p{font-size:13.5px;line-height:1.65;color:#5e5449;margin:12px 0 18px}
+.ph{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 22px}
+.ph div{background:#fff;padding:6px 6px 14px;border:1px solid var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
+.btn{display:inline-block;background:linear-gradient(135deg,#ebd398,#c5a059,#9c7630);color:#fff;text-decoration:none;font-size:10.5px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;padding:14px 26px;border:1px solid var(--dark);box-shadow:0 5px 15px rgba(156,118,48,.3)}
+</style>
+</head>
+<body>
+<div id="pts"></div>
+<div id="ov">
+  <div class="env" id="env">
+    <div class="let"><span class="sub">Annunciamo con gioia</span><strong class="ser" style="font-size:36px;font-style:italic;color:#8f6b29">P &amp; V</strong><span class="ser">31 Maggio 2027</span></div>
+    <div class="pkt"></div><div class="flp"></div><div class="seal">P&amp;V</div>
+  </div>
+  <div class="hint">Tocca il sigillo per aprire</div>
+</div>
+<div class="page">
+  <div class="card">
+    <div class="c tl"></div><div class="c tr"></div><div class="c bl"></div><div class="c br"></div>
+    <div class="sub">Annunciamo con gioia<br>il nostro matrimonio</div>
+    <div class="ser ini">P &amp; V</div>
+    <div class="ser dt">31 Maggio 2027</div>
+    <div class="cd">
+      <div><span id="d">00</span><small>Giorni</small></div>
+      <div><span id="h">00</span><small>Ore</small></div>
+      <div><span id="m">00</span><small>Minuti</small></div>
+      <div><span id="s">00</span><small>Secondi</small></div>
+    </div>
+  </div>
+  <div class="card">
+    <div class="c tl"></div><div class="c tr"></div><div class="c bl"></div><div class="c br"></div>
+    <h2 class="scr">I nostri momenti</h2>
+    <p>Scatta e condividi con noi i ricordi più belli di questa giornata sul nostro profilo Instagram.</p>
+    <div class="ph">
+      <div><img src="foto1.jpg" alt="Foto 1"></div>
+      <div><img src="foto2.jpg" alt="Foto 2"></div>
+    </div>
+    <a href="https://instagram.com" target="_blank" class="btn">Condividi su Instagram</a>
+  </div>
+  <div class="card">
+    <div class="c tl"></div><div class="c tr"></div><div class="c bl"></div><div class="c br"></div>
+    <h2 class="scr">La Cerimonia</h2>
+    <p><strong class="ser" style="font-size:21px;color:#3b332b">Chiesa di Santa Maria</strong><br>Ore 11:00 • Via Roma 10, Città</p>
+    <a href="https://google.com" target="_blank" class="btn">Indicazioni Chiesa</a>
+  </div>
+  <div class="card">
+    <div class="c tl"></div><div class="c tr"></div><div class="c bl"></div><div class="c br"></div>
+    <h2 class="scr">Il Ricevimento</h2>
+    <p><strong class="ser" style="font-size:21px;color:#3b332b">Villa dei Fiori</strong><br>Ore 13:30 • Strada Panoramica 25, Città</p>
+    <a href="https://google.com" target="_blank" class="btn">Indicazioni Sala</a>
+  </div>
+</div>
+<script>
+var ov=document.getElementById('ov'),env=document.getElementById('env'),ok=0;
+for(var i=0;i<20;i++){var p=document.createElement('div');p.className='dot';var z=(Math.random()*5+3)+'px';p.style.width=z;p.style.height=z;p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(Math.random()*6+6)+'s';p.style.animationDelay=(Math.random()*4)+'s';document.getElementById('pts').appendChild(p)}
+function openEnv(){if(ok)return;ok=1;env.classList.add('open');setTimeout(function(){ov.classList.add('hide')},1500)}
+ov.addEventListener('click',openEnv);ov.addEventListener('touchstart',openEnv);
+var t=new Date(2027,4,31,11,0,0).getTime();
+setInterval(function(){var diff=t-new Date().getTime();if(diff<0)return;document.getElementById('d').innerText=String(Math.floor(diff/86400000)).padStart(2,'0');document.getElementById('h').innerText=String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');document.getElementById('m').innerText=String(Math.floor((diff%3600000)/60000)).padStart(2,'0');document.getElementById('s').innerText=String(Math.floor((diff%60000)/1000)).padStart(2,'0')},1000);
+</script>
+</body>
+</html>
