@@ -44,7 +44,9 @@ p{font-size:13.5px;line-height:1.65;color:#5e5449;margin:12px 0 18px}
 .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 22px}
 .ph div{background:#fff;padding:6px 6px 14px;border:1px solid var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.08)}
 .ph img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
-.btn{display:inline-block;background:linear-gradient(135deg,#ebd398,#c5a059,#9c7630);color:#fff;text-decoration:none;font-size:10.5px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;padding:14px 26px;border:1px solid var(--dark);box-shadow:0 5px 15px rgba(156,118,48,.3)}
+.btn-group{display:flex;flex-direction:column;gap:12px;align-items:center}
+.btn{display:inline-block;width:100%;max-width:270px;background:linear-gradient(135deg,#ebd398,#c5a059,#9c7630);color:#fff;text-decoration:none;font-size:10.5px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;padding:14px 20px;border:1px solid var(--dark);box-shadow:0 5px 15px rgba(156,118,48,.3)}
+.btn-outline{background:#fffdf9;color:var(--dark);border:1px solid var(--gold);box-shadow:none}
 </style>
 </head>
 <body>
@@ -72,12 +74,15 @@ p{font-size:13.5px;line-height:1.65;color:#5e5449;margin:12px 0 18px}
   <div class="card">
     <div class="c tl"></div><div class="c tr"></div><div class="c bl"></div><div class="c br"></div>
     <h2 class="scr">I nostri momenti</h2>
-    <p>Scatta e condividi con noi i ricordi più belli di questa giornata sul nostro profilo Instagram.</p>
+    <p>Scatta e carica le tue foto nella nostra galleria condivisa, oppure sfoglia gli scatti caricati dagli altri invitati.</p>
     <div class="ph">
       <div><img src="foto1.jpg" alt="Foto 1"></div>
       <div><img src="foto2.jpg" alt="Foto 2"></div>
     </div>
-    <a href="https://instagram.com" target="_blank" class="btn">Condividi su Instagram</a>
+    <div class="btn-group">
+      <a href="LINK_CARICA_FOTO" target="_blank" class="btn">Carica la tua foto</a>
+      <a href="LINK_GUARDA_FOTO" target="_blank" class="btn btn-outline">Guarda le foto</a>
+    </div>
   </div>
   <div class="card">
     <div class="c tl"></div><div class="c tr"></div><div class="c bl"></div><div class="c br"></div>
@@ -102,3 +107,4 @@ setInterval(function(){var diff=t-new Date().getTime();if(diff<0)return;document
 </script>
 </body>
 </html>
+
