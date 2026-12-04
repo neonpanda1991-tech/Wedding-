@@ -8,66 +8,43 @@
 :root{--ivory:#f9f5ed;--gold:#c5a059;--dark:#876221;--shine:#f2dfa8;--txt:#362e26}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:#15120e;font-family:'Montserrat',sans-serif;color:var(--txt);display:flex;justify-content:center;overflow-x:hidden}
-
-/* BUSTA ARISTOCRATICA CON TIMBRO NOBILE */
-#ov{position:fixed;inset:0;background:radial-gradient(circle at center,#2b241c 0%,#0d0b08 100%);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:1.3s ease;cursor:pointer}
+#ov{position:fixed;inset:0;background:radial-gradient(circle,#2b241c 0%,#0d0b08 100%);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:1.2s;cursor:pointer}
 #ov.hide{opacity:0;visibility:hidden;pointer-events:none}
-.env{position:relative;width:324px;height:218px;background:linear-gradient(145deg,#dfc68c,#96702b);border:1.5px solid var(--shine);border-radius:3px;box-shadow:0 32px 75px rgba(0,0,0,.9),0 0 35px rgba(197,160,89,.18);animation:fl 4.5s ease-in-out infinite}
-@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-
-.let{position:absolute;inset:12px 14px;background:#fffdf8;border:1px solid var(--gold);text-align:center;transition:1.4s cubic-bezier(.22,1,.36,1);z-index:2;display:flex;flex-direction:column;justify-content:center;box-shadow:0 5px 20px rgba(0,0,0,.18)}
-.let::after{content:"";position:absolute;inset:4px;border:.5px solid rgba(197,160,89,.55)}
-.env.open .let{transform:translateY(-138px) scale(1.03)}
-
+.env{position:relative;width:320px;height:215px;background:linear-gradient(145deg,#dfc68c,#96702b);border:1.5px solid var(--shine);border-radius:3px;box-shadow:0 30px 70px rgba(0,0,0,.9);animation:fl 4.5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.let{position:absolute;inset:12px 14px;background:#fffdf8;border:1px solid var(--gold);text-align:center;transition:1.3s;z-index:2;display:flex;flex-direction:column;justify-content:center}
+.env.open .let{transform:translateY(-130px)}
 .pkt{position:absolute;inset:0;z-index:3;background:linear-gradient(142deg,#f7f1e4 50%,transparent 50.3%),linear-gradient(218deg,#efe6d4 50%,transparent 50.3%)}
-.pkt::after{content:"";position:absolute;bottom:0;left:0;right:0;height:124px;background:linear-gradient(to top,#ebe1ce,#faf5eb);clip-path:polygon(0 100%,50% 10%,100% 100%);border-top:1px solid rgba(197,160,89,.35)}
-
-.flp{position:absolute;top:0;left:0;right:0;height:134px;background:linear-gradient(180deg,#f8f3e8 0%,#e4d8c0 100%);clip-path:polygon(0 0,50% 96%,100% 0);transform-origin:top;transition:1s cubic-bezier(.4,0,.2,1);z-index:4;filter:drop-shadow(0 6px 12px rgba(0,0,0,.25))}
+.pkt::after{content:"";position:absolute;bottom:0;left:0;right:0;height:122px;background:linear-gradient(to top,#ebe1ce,#faf5eb);clip-path:polygon(0 100%,50% 10%,100% 100%)}
+.flp{position:absolute;top:0;left:0;right:0;height:132px;background:linear-gradient(180deg,#f8f3e8,#e4d8c0);clip-path:polygon(0 0,50% 96%,100% 0);transform-origin:top;transition:.9s;z-index:4}
 .env.open .flp{transform:rotateX(180deg);z-index:1}
-
-/* TIMBRO NOBILIARE IN CERALACCA ORO */
-.seal{position:absolute;top:92px;left:50%;transform:translateX(-50%);width:74px;height:74px;border-radius:53% 47% 52% 48% / 47% 54% 46% 53%;background:radial-gradient(circle at 30% 28%,#fae9bd 0%,#c49b4d 55%,#755216 100%);box-shadow:0 8px 22px rgba(0,0,0,.5),inset 0 2px 5px rgba(255,255,255,.75),inset 0 -4px 7px rgba(80,52,10,.65);z-index:5;display:flex;align-items:center;justify-content:center;transition:.45s}
-.seal::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1px solid rgba(255,248,225,.65)}
-.env.open .seal{opacity:0;transform:translateX(-50%) scale(1.35)}
-
-.hint{margin-top:42px;font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:3.5px;text-transform:uppercase;color:var(--shine);animation:pu 2.2s infinite}
+.seal{position:absolute;top:90px;left:50%;transform:translateX(-50%);width:74px;height:74px;border-radius:53% 47% 52% 48%/47% 54% 46% 53%;background:radial-gradient(circle at 30% 28%,#fae9bd,#c49b4d 55%,#755216);box-shadow:0 8px 22px rgba(0,0,0,.55),inset 0 2px 5px rgba(255,255,255,.75);z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff9e6;font-family:'Cinzel',serif;transition:.4s}
+.seal::before{content:"";position:absolute;inset:5px;border-radius:50%;border:1.5px dashed rgba(255,248,225,.75)}
+.env.open .seal{opacity:0;transform:translateX(-50%) scale(1.3)}
+.hint{margin-top:40px;font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:3px;text-transform:uppercase;color:var(--shine);animation:pu 2s infinite}
 @keyframes pu{0%,100%{opacity:.45}50%{opacity:1}}
-
-/* PULVISCOLO DORATO */
 #pts{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}
 .dot{position:absolute;background:radial-gradient(circle,#ebd398,transparent 70%);border-radius:50%;animation:fa linear infinite}
 @keyframes fa{0%{transform:translateY(-10vh);opacity:0}20%{opacity:.85}80%{opacity:.75}100%{transform:translateY(110vh);opacity:0}}
-
-/* FOGLIO CON RICAMI BAROCCHI */
-.page{width:100%;max-width:460px;background-color:var(--ivory);background-image:radial-gradient(#dcd1be .7px,transparent .7px),radial-gradient(#e4dac8 .5px,var(--ivory) .5px);background-size:22px 22px;background-position:0 0,11px 11px;padding:22px 16px 60px;min-height:100vh}
-.card{border:1.5px solid var(--gold);background:linear-gradient(180deg,#fffefb 0%,#faf5eb 100%);padding:46px 22px;margin-bottom:24px;text-align:center;position:relative;box-shadow:0 12px 32px rgba(54,46,38,.09)}
-.card::before{content:"";position:absolute;inset:7px;border:.8px solid rgba(197,160,89,.65);pointer-events:none}
-
-/* Ricami angolari SVG */
-.lace{position:absolute;width:54px;height:54px;pointer-events:none;opacity:.85}
-.ltl{top:8px;left:8px}
-.ltr{top:8px;right:8px;transform:scaleX(-1)}
-.lbl{bottom:8px;left:8px;transform:scaleY(-1)}
-.lbr{bottom:8px;right:8px;transform:scale(-1,-1)}
-
+.page{width:100%;max-width:460px;background:var(--ivory);background-image:radial-gradient(#dcd1be .7px,transparent .7px);background-size:20px 20px;padding:22px 16px 60px;min-height:100vh}
+.card{border:2px solid var(--gold);outline:4px double rgba(197,160,89,.45);outline-offset:-10px;background:linear-gradient(180deg,#fffefb,#faf5eb);padding:44px 22px;margin-bottom:24px;text-align:center;position:relative;box-shadow:0 12px 30px rgba(54,46,38,.09)}
+.lace-top,.lace-bot{font-size:15px;letter-spacing:6px;color:var(--gold);opacity:.85;margin:4px 0}
 .scr{font-family:'Great Vibes',cursive;font-size:44px;color:var(--dark);font-weight:400;margin-bottom:4px}
 .ser{font-family:'Cormorant Garamond',serif}
 .cin{font-family:'Cinzel',serif}
-.ini{font-size:60px;font-style:italic;letter-spacing:6px;color:var(--dark);margin:6px 0}
-.sub{font-size:9.5px;letter-spacing:3.2px;text-transform:uppercase;color:var(--dark);line-height:1.6}
-.dt{font-size:22px;letter-spacing:2.5px;margin:8px 0 22px}
-
+.ini{font-size:60px;font-style:italic;letter-spacing:6px;color:var(--dark);margin:4px 0}
+.sub{font-size:9.5px;letter-spacing:3px;text-transform:uppercase;color:var(--dark);line-height:1.6}
+.dt{font-size:22px;letter-spacing:2px;margin:8px 0 20px}
 .cd{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:310px;margin:0 auto}
-.cd div{border:1px solid rgba(197,160,89,.75);background:#fffdf9;padding:10px 4px;box-shadow:inset 0 0 8px rgba(197,160,89,.12)}
+.cd div{border:1px solid rgba(197,160,89,.75);background:#fffdf9;padding:10px 4px}
 .cd span{display:block;font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:var(--dark)}
 .cd small{font-size:8.5px;text-transform:uppercase;letter-spacing:1px;color:#786d60}
-
 p{font-size:13.5px;line-height:1.65;color:#594f44;margin:12px 0 18px}
 .ph{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 22px}
 .ph div{background:#fff;padding:6px 6px 14px;border:1px solid var(--gold);box-shadow:0 6px 16px rgba(0,0,0,.08)}
 .ph img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block}
 .btn-group{display:flex;flex-direction:column;gap:12px;align-items:center}
-.btn{display:inline-block;width:100%;max-width:270px;background:linear-gradient(135deg,#ebd398,#c5a059,#96702b);color:#fff;text-decoration:none;font-size:10.5px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;padding:14px 20px;border:1px solid var(--dark);box-shadow:0 5px 15px rgba(150,112,43,.32)}
+.btn{display:inline-block;width:100%;max-width:270px;background:linear-gradient(135deg,#ebd398,#c5a059,#96702b);color:#fff;text-decoration:none;font-size:10.5px;font-weight:500;letter-spacing:2.2px;text-transform:uppercase;padding:14px 20px;border:1px solid var(--dark);box-shadow:0 5px 15px rgba(150,112,43,.3)}
 .btn-outline{background:#fffdf9;color:var(--dark);border:1px solid var(--gold);box-shadow:none}
 </style>
 </head>
@@ -75,39 +52,18 @@ p{font-size:13.5px;line-height:1.65;color:#594f44;margin:12px 0 18px}
 <div id="pts"></div>
 <div id="ov">
   <div class="env" id="env">
-    <div class="let"><span class="cin sub">Annunciamo con gioia</span><strong class="ser" style="font-size:38px;font-style:italic;color:#876221">P &amp; V</strong><span class="ser" style="font-size:16px">31 Maggio 2027</span></div>
+    <div class="let"><span class="cin sub">Annunciamo con gioia</span><strong class="ser" style="font-size:38px;font-style:italic;color:#876221">P &amp; V</strong><span class="ser">31 Maggio 2027</span></div>
     <div class="pkt"></div><div class="flp"></div>
-    <!-- TIMBRO STILE NOBILE CON CORONA E ALLORO -->
-    <div class="seal">
-      <svg width="52" height="52" viewBox="0 0 100 100" fill="none">
-        <!-- Corona nobile -->
-        <path d="M35 28L40 19L50 25L60 19L65 28H35Z" stroke="#fff9e6" stroke-width="2.2" fill="rgba(255,249,230,0.2)"/>
-        <!-- Ghirlanda d'alloro -->
-        <path d="M26 35C16 48 20 72 44 82" stroke="#fff9e6" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
-        <path d="M74 35C84 48 80 72 56 82" stroke="#fff9e6" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
-        <!-- Monogramma -->
-        <text x="50" y="61" text-anchor="middle" fill="#fff9e6" font-family="Cinzel, serif" font-size="22" font-weight="600" letter-spacing="1">P&amp;V</text>
-      </svg>
-    </div>
+    <div class="seal"><span style="font-size:13px;line-height:1">♛</span><strong style="font-size:17px;letter-spacing:1px">P&amp;V</strong></div>
   </div>
   <div class="hint">Tocca il sigillo reale per aprire</div>
 </div>
-
 <div class="page">
-  <!-- 1. COPERTINA -->
   <div class="card">
-    <svg class="lace ltl" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-    <svg class="lace ltr" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-    <svg class="lace lbl" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-    <svg class="lace lbr" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-
+    <div class="lace-top">❧ ❁ ❧</div>
     <div class="cin sub">Annunciamo con gioia<br>il nostro matrimonio</div>
     <div class="ser ini">P &amp; V</div>
-    <!-- Fregio ricamato -->
-    <svg width="160" height="20" viewBox="0 0 200 24" fill="none" style="margin:2px auto 6px">
-      <path d="M10 12H75C85 12 90 4 100 4C110 4 115 12 125 12H190M85 12C90 20 110 20 115 12" stroke="#c5a059" stroke-width="1.5"/>
-      <circle cx="100" cy="12" r="3" fill="#c5a059"/>
-    </svg>
+    <div class="lace-bot">─── ❖ ───</div>
     <div class="cin dt">31 Maggio 2027</div>
     <div class="cd">
       <div><span id="d">00</span><small>Giorni</small></div>
@@ -115,12 +71,44 @@ p{font-size:13.5px;line-height:1.65;color:#594f44;margin:12px 0 18px}
       <div><span id="m">00</span><small>Minuti</small></div>
       <div><span id="s">00</span><small>Secondi</small></div>
     </div>
+    <div class="lace-bot" style="margin-top:18px">❧ ❁ ❧</div>
   </div>
-
-  <!-- 2. FOTO E GALLERIA -->
   <div class="card">
-    <svg class="lace ltl" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-    <svg class="lace ltr" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-    <svg class="lace lbl" viewBox="0 0 100 100" fill="none"><path d="M5 95V15C5 9 9 5 15 5H95M15 80C15 45 45 15 80 15M25 60C25 40 40 25 60 25M12 12C24 12 30 24 20 32C12 38 6 26 16 20" stroke="#c5a059" stroke-width="2"/></svg>
-
-
+    <div class="lace-top">❧ ❁ ❧</div>
+    <h2 class="scr">I nostri momenti</h2>
+    <p>Scatta e carica le tue foto nella nostra galleria condivisa, oppure sfoglia gli scatti caricati dagli altri invitati.</p>
+    <div class="ph">
+      <div><img src="foto1.jpg" alt="Foto 1"></div>
+      <div><img src="foto2.jpg" alt="Foto 2"></div>
+    </div>
+    <div class="btn-group">
+      <a href="LINK_CARICA_FOTO" target="_blank" class="btn">Carica la tua foto</a>
+      <a href="LINK_GUARDA_FOTO" target="_blank" class="btn btn-outline">Guarda le foto</a>
+    </div>
+    <div class="lace-bot" style="margin-top:18px">❧ ❁ ❧</div>
+  </div>
+  <div class="card">
+    <div class="lace-top">❧ ❁ ❧</div>
+    <h2 class="scr">La Cerimonia</h2>
+    <p><strong class="ser" style="font-size:22px;color:#362e26">Chiesa di Santa Maria</strong><br>Ore 11:00 • Via Roma 10, Città</p>
+    <a href="https://google.com" target="_blank" class="btn">Indicazioni Chiesa</a>
+    <div class="lace-bot" style="margin-top:18px">❧ ❁ ❧</div>
+  </div>
+  <div class="card">
+    <div class="lace-top">❧ ❁ ❧</div>
+    <h2 class="scr">Il Ricevimento</h2>
+    <p><strong class="ser" style="font-size:22px;color:#362e26">Villa dei Fiori</strong><br>Ore 13:30 • Strada Panoramica 25, Città</p>
+    <a href="https://google.com" target="_blank" class="btn">Indicazioni Sala</a>
+    <div class="lace-bot" style="margin-top:18px">❧ ❁ ❧</div>
+  </div>
+</div>
+<script>
+var ov=document.getElementById('ov'),env=document.getElementById('env'),ok=0;
+for(var i=0;i<22;i++){var p=document.createElement('div');p.className='dot';var z=(Math.random()*5+3)+'px';p.style.width=z;p.style.height=z;p.style.left=(Math.random()*100)+'vw';p.style.animationDuration=(Math.random()*6+6)+'s';p.style.animationDelay=(Math.random()*4)+'s';document.getElementById('pts').appendChild(p)}
+function openEnv(){if(ok)return;ok=1;env.classList.add('open');setTimeout(function(){ov.classList.add('hide')},1550)}
+ov.addEventListener('click',openEnv);ov.addEventListener('touchstart',openEnv);
+var t=new Date(2027,4,31,11,0,0).getTime();
+setInterval(function(){var diff=t-new Date().getTime();if(diff<0)return;document.getElementById('d').innerText=String(Math.floor(diff/86400000)).padStart(2,'0');document.getElementById('h').innerText=String(Math.floor((diff%86400000)/3600000)).padStart(2,'0');document.getElementById('m').innerText=String(Math.floor((diff%3600000)/60000)).padStart(2,'0');document.getElementById('s').innerText=String(Math.floor((diff%60000)/1000)).padStart(2,'0')},1000);
+</script>
+</body>
+</html>
